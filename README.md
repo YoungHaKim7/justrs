@@ -86,6 +86,18 @@ Available recipes:
     xx                    # hex view("rg -i <search>" | "grep -rni <search>")
 ```
 
+# 할당한 변수들 점검
+- `just --evaluate`
+
+```bash
+just --evaluate
+iso_dir      := "/tmp/x86_64_kernel_iso"
+kernel_bin   := "/home/gygy/my_projects/Rust_Lang/rust_os_x86_64/001_nographic/a02_divide_conquer_codetarget/x86_64-unknown-none/release/kernel.bin"
+kernel_elf   := "/home/gygy/my_projects/Rust_Lang/rust_os_x86_64/001_nographic/a02_divide_conquer_codetarget/x86_64-unknown-none/releasea02_divide_conquer_code"
+project_dir  := "/home/gygy/my_projects/Rust_Lang/rust_os_x86_64/001_nographic/a02_divide_conquer_code"
+project_name := "a02_divide_conquer_code"
+```
+
 # justfile공부하기 좋다
 
 - https://github.com/lucasgelfond/zerobrew/blob/main/Justfile
