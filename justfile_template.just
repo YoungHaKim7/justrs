@@ -49,6 +49,11 @@ fi:
     cargo doc --open
     cargo audit
 
+# fmt(rust+toml)(cargo install taplo-cli --locked)(https://taplo.tamasfe.dev/)
+fmt:
+    taplo fmt --check --diff
+    cargo fmt
+
 # cargo check(Test Before Deployment)
 c:
     cargo check --all-features --all-targets --all
