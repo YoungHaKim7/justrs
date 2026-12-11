@@ -177,3 +177,14 @@ gi:
     echo "pkg/" >> .gitignore
     echo "/wasm-pack.log" >> .gitignore
     echo "dist/" >> .gitignore
+    echo "# See https://taplo.tamasfe.dev/configuration/file.html" >> .taplo.toml
+    echo "# and https://taplo.tamasfe.dev/configuration/formatter-options.html" >> .taplo.toml
+    echo "" >> .taplo.toml
+    echo "[formatting]" >> .taplo.toml
+    echo "# Aligning comments with the largest line creates" >> .taplo.toml
+    echo "# diff noise when neighboring lines are changed." >> .taplo.toml
+    echo "align_comments = false" >> .taplo.toml
+    echo "" >> .taplo.toml
+    echo "# Matches how rustfmt formats Rust code" >> .taplo.toml
+    echo "column_width = 100" >> .taplo.toml
+    echo "indent_string = \"    \"" >> .taplo.toml
